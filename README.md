@@ -15,11 +15,11 @@
 
 **Before**: a non-Steam game with nothing but a "detailed information is unavailable" note.
 
-![Before: the stock GTA VI Library page](images/preview-before.png)
+![Before: the stock GTA VI Library page](preview-before.png)
 
 **After**: the latest GTA VI news, in a native-looking Activity section with your own artwork.
 
-![After: the GTA VI Library page with the Activity section](images/preview-after.png)
+![After: the GTA VI Library page with the Activity section](preview-after.png)
 
 ## Features
 
@@ -153,7 +153,7 @@ millennium.toml                  plugin id, version and entry points
 package.json                     build scripts
 artwork.config.json              optional artwork links
 artwork/                         your artwork files (override the links)
-images/                          screenshots used in this README
+preview-before.png / preview-after.png  screenshots used in this README
 scripts/fetch-artwork.mjs        runs before each build and embeds the artwork
 backend/main.lua                 fetches and caches the news
 frontend/index.tsx               builds the Activity section on the Library page
