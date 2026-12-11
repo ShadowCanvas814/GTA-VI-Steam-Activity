@@ -12,3 +12,5 @@ Put hero.png / grid.png / logo.png / icon.png in `artwork/` (or edit links in `a
 
 ## News
 Rockstar Newswire first; falls back to Google News RSS. The section header shows which.
+
+I Will add a more detailed readme with more in depth install instructions tomorrow
