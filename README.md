@@ -9,6 +9,16 @@ A [Millennium](https://steambrew.app) plugin that adds an **Activity** section t
 
 **News sources:** Rockstar Newswire first. If Rockstar blocks the request, it falls back to a Google News RSS search for GTA VI. The small label at the top right of the section says which one was used. The last result is cached, so the section still shows something if you are offline.
 
+## Preview
+
+# Before:
+
+![preview](Frosty-Night-V2/previewbefore.png)
+
+# After:
+
+![preview](Frosty-Night-V2/previewafter.png)
+
 ## Requirements
 
 - Steam with **Millennium 3.x** installed (built and tested against v3.7.0, Windows).
