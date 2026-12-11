@@ -13,11 +13,11 @@ A [Millennium](https://steambrew.app) plugin that adds an **Activity** section t
 
 # Before:
 
-![preview](Frosty-Night-V2/previewbefore.png)
+![preview](GTA-VI-Steam-Activity/previewbefore.png)
 
 # After:
 
-![preview](Frosty-Night-V2/previewafter.png)
+![preview](GTA-VI-Steam-Activity/previewafter.png)
 
 ## Requirements
 
