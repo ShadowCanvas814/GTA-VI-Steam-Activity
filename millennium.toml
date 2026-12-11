@@ -1,0 +1,18 @@
+[plugin]
+id = "com.shadowcanvas.gta6activity"
+name = "GTA VI Activity Tracker"
+version = "1.4.3"
+author = "ShadowCanvas815"
+description = "Shows Rockstar Newswire updates and SteamGridDB artwork for Grand Theft Auto VI on its Library page, even though it has no Steam App ID."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+# "auto" packs the .star and installs it into your Millennium plugins folder.
+# Change to "dist" to just produce a file and copy it yourself.
+output_path = "auto"

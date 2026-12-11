@@ -1,0 +1,14 @@
+{
+  "name": "gta6-activity-tracker",
+  "version": "1.4.3",
+  "private": true,
+  "scripts": {
+    "artwork": "node scripts/fetch-artwork.mjs",
+    "build": "node scripts/fetch-artwork.mjs && starlight pack --release",
+    "dev": "starlight watch"
+  },
+  "devDependencies": {
+    "@steambrew/starlight": "^1.1.3",
+    "typescript": "^5.4.0"
+  }
+}
