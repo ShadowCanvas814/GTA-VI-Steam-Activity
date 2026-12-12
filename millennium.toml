@@ -1,7 +1,7 @@
 [plugin]
 id = "com.shadowcanvas.gta6activity"
 name = "GTA VI Activity Tracker"
-version = "1.4.3"
+version = "1.8.0"
 author = "ShadowCanvas815"
 description = "Shows Rockstar Newswire updates and SteamGridDB artwork for Grand Theft Auto VI on its Library page, even though it has no Steam App ID."
 
